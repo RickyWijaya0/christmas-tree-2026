@@ -1,0 +1,4 @@
+{
+  "customFile": null,
+  "note": "To use your own royalty-free Christmas instrumental MP3, place it in public/audio/christmas-music.mp3 and set customFile to \"/audio/christmas-music.mp3\"."
+}
